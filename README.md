@@ -58,9 +58,4 @@ Une fenêtre s’ouvre : choisir un **suspect** et un **crime**, puis utiliser l
 
 Les faits et les règles sont définis et commentés dans `enquete.pl`.
                     
-                    - Projet IA — M1 IG G1
-## Auteur
-- **KEVIN Annop Soraya**   Matricule 1194H-F 
-- **RAZANAJAFY  Toavina Larry Emmanuel** Matricule 1211 H-F
-
 
